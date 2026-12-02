@@ -1,0 +1,6 @@
+{
+  "name": "AURORA//NEXUS",
+  "description": "A futuristic nocturnal social communication platform with real-time communities, direct messaging, 24-hour stories, WebRTC voice and video calls, music profiles, dynamic weather ambience, and an administrative command center.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
